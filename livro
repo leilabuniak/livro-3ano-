@@ -1,1 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site Incrível</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <header>
+        <nav>
+            <div class="logo">MinhaMarca</div>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Serviços</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo ao Futuro</h1>
+            <p>Criando soluções digitais com elegância e eficiência.</p>
+            <a href="#" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>Nossos Serviços</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Design</h3>
+                <p>Interfaces intuitivas e focadas na experiência do usuário.</p>
+            </div>
+            <div class="card">
+                <h3>Desenvolvimento</h3>
+                <p>Código limpo, rápido e otimizado para motores de busca.</p>
+            </div>
+            <div class="card">
+                <h3>Marketing</h3>
+                <p>Estratégias para fazer seu negócio decolar no digital.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 MinhaMarca - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
